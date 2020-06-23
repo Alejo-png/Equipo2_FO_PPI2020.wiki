@@ -10,3 +10,5 @@ Nuestra aplicación consiste en una aplicación móvil que se encargara de brind
 ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/ESPINA%20DE%20PESCADO.jpeg?raw=true)
 # DECLARACIÓN DE LA SITUACIÓN
  ### La Falta de atención oportuna a los pacientes con accidentes de primer grado, causada por el desconocimiento y falta de información sobre primeros auxilios por parte de los ciudadanos, y demoras en los servicios de emergencia, tiene como efecto una mala recuperación de la herida.
+# VISIÓN DEL PRODUCTO
+## Es una aplicación para toda persona que esté involucrada en el momento del accidente, que requiera recibir una ayuda, al no tener ningún especialista de la salud cerca Se llama salud y bienestar, Es una plataforma móvil, que permite brindar le ayuda a  las personas  en un accidente de primer grado, a diferencia de otras aplicaciones en esta se podrá brindar un buen servicio oportuno a la persona que haya sufrido el accidente, nuestro servicio le permite al usuario recibir ayuda de manera puntual y evitando mayores riesgos en el afectado, ya que es una herida de fácil atención.
