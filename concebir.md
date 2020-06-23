@@ -10,4 +10,4 @@ Nuestra aplicación consiste en una aplicación móvil que se encargara de brind
 ## ESPINA DE PESCADO
 ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/ESPINA%20DE%20PESCADO.jpeg?raw=true)
 # DECLARACIÓN DE LA SITUACIÓN
-## La Falta de atención oportuna a los pacientes con accidentes de primer grado, causada por el desconocimiento y falta de información sobre primeros auxilios por parte de los ciudadanos, y demoras en los servicios de emergencia, tiene como efecto una mala recuperación de la herida.
+ ### La Falta de atención oportuna a los pacientes con accidentes de primer grado, causada por el desconocimiento y falta de información sobre primeros auxilios por parte de los ciudadanos, y demoras en los servicios de emergencia, tiene como efecto una mala recuperación de la herida.
