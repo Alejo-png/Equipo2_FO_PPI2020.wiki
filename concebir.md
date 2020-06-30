@@ -27,6 +27,8 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 <td>Esta solución que tenemos podría ser un gran aporte para la sociedad actual ya que hay muy pocas personas que saben la manera adecuada de tratar un herido y podría</td>
   </tr>
 </table>
+
+
 # VALIDACIÓN POR LO MENOS CON CINCO USUARIOS
 ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/ENCUESTA%231.jpeg?raw=true)
 ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/ENCUESTA%231.jpeg)
