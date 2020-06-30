@@ -29,3 +29,4 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 </table>
 # VALIDACIÓN POR LO MENOS CON CINCO USUARIOS
 ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/ENCUESTA%231.jpeg?raw=true)
+![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/ENCUESTA%231.jpeg)
