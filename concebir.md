@@ -4,15 +4,50 @@
 # DECLARACIÓN DE LA SITUACIÓN
  ### La Falta de atención oportuna a los pacientes con accidentes de primer grado, causada por el desconocimiento y falta de información sobre primeros auxilios por parte de los ciudadanos, y demoras en los servicios de emergencia, tiene como efecto una mala recuperación de la herida.
 # IDENTIFICACIÓN DE LOS INTERESADOS
-## -las personas interesada y que reciben beneficios con esta aplicación esta divida entre el afectado y el que lo ayuda ya que por un lado esta el usuario de la app que desea ayudar a la persona que se vio involucrada en el accidente , por otro lado esta el personal medico que agradecería que evitara que la situación se viera peor por una demora por parte de la ambulancia facilitando el trabajo y por ultimo y mas importante se encuentra el afectado que no tendría que sufrir por mucho tiempo por la demora de personal medico ya que lo pueden ayudar inmediatamente y de forma prudente
+## -las personas interesada y que reciben beneficios con esta aplicación está dividida entre el afectado y el que lo ayuda ya que por un lado está el usuario de la app que desea ayudar a la persona que se vio involucrada en el accidente , por otro lado está el personal médico que agradecería que evitará que la situación se viera peor por una demora por parte de la ambulancia facilitando el trabajo y por ultimo y mas importante se encuentra el afectado que no tendría que sufrir por mucho tiempo por la demora de personal médico ya que lo pueden ayudar inmediatamente y de forma prudente
+
+<table>
+  <tr>
+    <td>NOMBRE</td>
+    <td>Accidentado</td>
+<tr>
+    <td>fUNCIÓN</td>
+    <td>Usuario que acompaña al accidentado</td>
+</tr>
+<tr>
+<td>RELEVANCIA</td>
+<td>Muy alta</td>
+</tr>  
+<tr>
+<td>ROL EN EL SISTEMA</td>
+<td>Quién va a dar el primer auxilio</td>
+  </tr>
+<tr>
+<td>RESPONSABILIDADES</td>
+<td>mantener la calma, y recurrir a la aplicación para poder obtener la información necesaria para dar ese primer auxilio</td>
+</tr>
+<tr>
+<td>Conocimientos</td>
+<td>Debe tener un conocimiento básico en primeros auxilios y debe conocer cómo manejar aplicaciones</td>
+</tr>
+<tr>
+<td>Disponibilidad</td>
+<td>Depende de la persona que lo acompañe, que si este a su lado.</td>
+</tr>
+<tr>
+<td>Objetivos</td>
+<td>Necesita que el sistema sea claro y que se pueda acceder de forma rápida para que en caso de una emergencia la persona que lo acompañe lo pueda atender</td>
+</tr>
+</table>
+
 # VISIÓN DEL PRODUCTO
-## Es una aplicación para toda persona que esté involucrada en el momento del accidente, que requiera recibir una ayuda, al no tener ningún especialista de la salud cerca Se llama salud y bienestar, Es una plataforma móvil, que permite brindar le ayuda a  las personas  en un accidente de primer grado, a diferencia de otras aplicaciones en esta se podrá brindar un buen servicio oportuno a la persona que haya sufrido el accidente, nuestro servicio le permite al usuario recibir ayuda de manera puntual y evitando mayores riesgos en el afectado, ya que es una herida de fácil atención.
+## Es una aplicación para toda persona que esté involucrada en el momento del accidente, que requiera recibir una ayuda, al no tener ningún especialista de la salud cerca Se llama salud y bienestar, Es una plataforma móvil, que permite brindarle ayuda a  las personas  en un accidente de primer grado, a diferencia de otras aplicaciones en esta se podrá brindar un buen servicio oportuno a la persona que haya sufrido el accidente, nuestro servicio le permite al usuario recibir ayuda de manera puntual y evitando mayores riesgos al afectado, ya que es una herida de fácil atención.
 # TABLERO DE VISIÓN
 <table>
   <tr>
     <td>SALUD Y BIENESTAR</td>
     <td>
-Es una aplicación para toda persona que esté involucrada en el momento del accidente, que requiera recibir una ayuda, al no tener ningún especialista de la salud cerca Se llama salud y bienestar, Es una plataforma móvil, que permite brindar le ayuda a  las personas  en un accidente de primer grado, a diferencia de otras aplicaciones en esta se podrá brindar un buen servicio oportuno a la persona que haya sufrido el accidente, nuestro servicio le permite al usuario recibir ayuda de manera puntual y evitando mayores riesgos en el afectado, ya que es una herida de fácil atención.
+Es una aplicación para toda persona que esté involucrada en el momento del accidente, que requiera recibir una ayuda, al no tener ningún especialista de la salud cerca Se llama salud y bienestar, Es una plataforma móvil, que permite brindarle ayuda a  las personas  en un accidente de primer grado, a diferencia de otras aplicaciones en esta se podrá brindar un buen servicio oportuno a la persona que haya sufrido el accidente, nuestro servicio le permite al usuario recibir ayuda de manera puntual y evitando mayores riesgos al afectado, ya que es una herida de fácil atención.
 </td>
 <tr>
     <td>ORIENTACIÓN</td>
