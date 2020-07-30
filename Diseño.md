@@ -10,7 +10,7 @@
 
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%236.jpeg?raw=true)
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%237.jpeg?raw=true)
-# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/raw/master/%239.jpeg?raw=true)
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%238.jpeg?raw=true)
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/raw/master/8.jpeg?raw=true)
 
 # PROTOTIPO DE ALTA FIDELIDAD
