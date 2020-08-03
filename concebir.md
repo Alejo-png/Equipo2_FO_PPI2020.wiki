@@ -111,5 +111,5 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%235criterios-aceptacion.jpeg?raw=true)
 
 # MAPA DE HISTORIAS DE USUARIO
-# 
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/mapa%20historias%20de%20usarios.jpg?raw=true)
 
