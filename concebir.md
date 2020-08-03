@@ -80,7 +80,6 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%232.jpeg?raw=true)
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%233.jpeg?raw=true)
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%234.jpeg?raw=true)
-![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%239.jpeg?raw=true)
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%235.jpeg?raw=true)
 
 # PROTOTIPO DE MEDIANA FIDELIDAD
