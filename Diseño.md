@@ -39,4 +39,8 @@
 # ENCUESTA DE APLICACIÓN
 ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/img-de%20encuesta%20de%20apliaci%C3%B3n.jpeg?raw=true)
 
+# CUADRO OOUX
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/OOUX.jpeg?raw=true)
+
+
 
