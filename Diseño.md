@@ -36,4 +36,7 @@
 # MAPA DE HISTORIAS DE USUARIO
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/mapa%20historias%20de%20usarios.jpg?raw=true)
 
+# ENCUESTA DE APLICACIÓN
+![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/img-de%20encuesta%20de%20apliaci%C3%B3n.jpeg?raw=true)
+
 
