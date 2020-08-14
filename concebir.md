@@ -99,9 +99,7 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/raw/master/%2313.jpeg?raw=true)
 
 # HISTORIAS DE USUARIO
-# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%231historia-usario.jpeg?raw=true)
-# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%232historia-usario.jpeg?raw=true)
-# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%233historia-usario.jpeg?raw=true)
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%23%231historia-usario.jpeg?raw=true)
 
 # CRITERIOS DE ACEPTACIÓN
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%231criterios-aceptacion.jpeg?raw=true)
