@@ -110,3 +110,8 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 # CUADRO OOUX
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/OOUX.jpeg?raw=true)
 
+
+# FLUJO DE TAREAS 
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/flujo%20de%20tareas-1.jpeg?raw=true)
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/flujo%20de%20tareas-2.jpeg?raw=true)
+
