@@ -101,6 +101,11 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 # HISTORIAS DE USUARIO-CRITERIOS DE ACEPTACIÓN
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/%23%231historia-usario.jpeg?raw=true)
 
+# CRITERIOS DE ACEPTACIÓN 
+
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/CRITERIO-ACEP%231.jpeg?raw=true)
+# ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/CRITERIO-ACEP%232.jpeg?raw=true)
+
 # MAPA DE HISTORIAS DE USUARIO
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/mapa%20historias%20de%20usarios.jpg?raw=true)
 
@@ -110,8 +115,9 @@ Es una aplicación para toda persona que esté involucrada en el momento del acc
 # CUADRO OOUX
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/OOUX.jpeg?raw=true)
 
-
 # FLUJO DE TAREAS 
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/flujo%20de%20tareas-1.jpeg?raw=true)
 # ![](https://github.com/Alejo-png/Equipo2_FO_PPI2020/blob/master/flujo%20de%20tareas-2.jpeg?raw=true)
+
+
 
